@@ -4,7 +4,7 @@ echo Compiling MedChain Blockchain System (Java 25)
 echo Demonstrating: Blockchain, Cryptography, Smart Contracts
 echo ========================================================
 
-set "JDK_BIN=C:\Users\Dithin Mukkati\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre\bin"
+set "JDK_BIN=C:\Users\varun\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre\bin"
 
 if exist "%JDK_BIN%\javac.exe" (
     set JAVAC="%JDK_BIN%\javac.exe"
