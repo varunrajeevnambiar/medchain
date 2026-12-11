@@ -3,7 +3,7 @@ echo ========================================================
 echo Running MedChain Blockchain Demo
 echo ========================================================
 
-set "JDK_BIN=C:\Users\Dithin Mukkati\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre\bin"
+set "JDK_BIN=C:\Users\Varun\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.4.v20260826-0822\jre\bin"
 
 if exist "%JDK_BIN%\java.exe" (
     set JAVA="%JDK_BIN%\java.exe"
